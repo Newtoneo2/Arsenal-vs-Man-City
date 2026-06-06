@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arsenal vs Man City - Match Dashboard</title>
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Arsenal vs. Manchester City</h1>
+        <p>Project Engine Framework & Data Deploy Tracking Dashboard</p>
+    </header>
+
+    <main class="container">
+        <!-- Main Panel: Historical Performance Core -->
+        <section class="card">
+            <h2>📊 Deployed Match Core (Recent Results)</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Competition</th>
+                            <th>Venue</th>
+                            <th>Matchup</th>
+                            <th>Score</th>
+                            <th>Key Metrics & Events</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Premier League</td>
+                            <td>Etihad Stadium</td>
+                            <td>Man City vs Arsenal</td>
+                            <td><span class="score-badge">2 - 1</span></td>
+                            <td>Cherki 15', Haaland 90' / Havertz 17'</td>
+                        </tr>
+                        <tr>
+                            <td>Carabao Cup Final</td>
+                            <td>Wembley Stadium</td>
+                            <td>Arsenal vs Man City</td>
+                            <td><span class="score-badge">0 - 2</span></td>
+                            <td>Nico O'Reilly 60', 64'</td>
+                        </tr>
+                        <tr>
+                            <td>Premier League</td>
+                            <td>Emirates Stadium</td>
+                            <td>Arsenal vs Man City</td>
+                            <td><span class="score-badge">1 - 1</span></td>
+                            <td>Martinelli 93' / Haaland 9'</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Visual Assets Grid Section Inside Core -->
+            <h2 class="section-divider">🖼️ Live Project Visual Assets</h2>
+            <div class="photo-grid">
+                <div class="photo-card">
+                    <div class="photo-placeholder"></div>
+                    <div class="photo-info">
+                        <h4>Premier League Action Highlights</h4>
+                        <a href="https://mancity.com" target="_blank">View Live Asset →</a>
+                    </div>
+                </div>
+                <div class="photo-card">
+                    <div class="photo-placeholder"></div>
+                    <div class="photo-info">
+                        <h4>Carabao Cup Final Coverage</h4>
+                        <a href="https://youtube.com" target="_blank">View Live Asset →</a>
+                    </div>
+                </div>
+                <div class="photo-card">
+                    <div class="photo-placeholder"></div>
+                    <div class="photo-info">
+                        <h4>Title Race Breakdown Panel</h4>
+                        <a href="https://aljazeera.com" target="_blank">View Live Asset →</a>
+                    </div>
+                </div>
+                <div class="photo-card">
+                    <div class="photo-placeholder"></div>
+                    <div class="photo-info">
+                        <h4>Community Shield Classic</h4>
+                        <a href="https://independent.co.uk" target="_blank">View Live Asset →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sidebar Components Panel -->
+        <aside class="sidebar">
+            <!-- Component 1: Rivalry Share Summary -->
+            <div class="card">
+                <h2>📈 Win Distribution Share</h2>
+                <div class="bar-container">
+                    <div class="bar-labels">
+                        <span class="text-arsenal">ARS: 35%</span>
+                        <span>Draws: 25%</span>
+                        <span class="text-mancity">MCI: 40%</span>
+                    </div>
+                    <div class="progress-bar-split">
+                        <div class="bar-ars"></div>
+                        <div class="bar-draw"></div>
+                        <div class="bar-mci"></div>
+                    </div>
+                </div>
+                <p class="helper-text">
+                    Data maps historical tracking ratios directly computed from deployed API instances.
+                </p>
+            </div>
+
+            <!-- Component 2: Backend Mock Endpoints -->
+            <div class="card">
+                <h2>🛠️ Active Backend APIs</h2>
+                <p class="helper-text spacing-bottom">
+                    Use this structured pattern for routing database payloads to components:
+                </p>
+                <pre><code>// GET /api/fixtures/latest
+{
+  "status": "deployed",
+  "fixture": "Arsenal vs Man City",
+  "active_metrics": {
+    "possession_split": "48% - 52%",
+    "expected_goals": "1.42 - 1.88"
+  }
+}</code></pre>
+            </div>
+        </aside>
+    </main>
+
+</body>
+</html>
